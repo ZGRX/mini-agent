@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-agent-team"
+version = "0.1.0"
+description = "从零实现的精简多 Agent 系统，设计参考 DS-Bot"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["mini_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
